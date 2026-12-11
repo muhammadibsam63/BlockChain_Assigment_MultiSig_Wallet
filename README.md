@@ -488,6 +488,7 @@ cast send "$WALLET" --value 1ether --rpc-url "$RPC" --private-key "$ALICE_KEY"
 │   └── forge-std/
 ├── foundry.toml
 ├── .env.example
+├── .gitattributes
 ├── .gitignore
 ├── LICENSE
 └── README.md
