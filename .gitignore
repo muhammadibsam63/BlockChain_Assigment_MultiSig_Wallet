@@ -1,0 +1,20 @@
+# Foundry build artefacts
+out/
+cache/
+broadcast/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Coverage
+lcov.info
+coverage/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
