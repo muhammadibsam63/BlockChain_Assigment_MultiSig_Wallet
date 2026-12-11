@@ -58,7 +58,7 @@ contract Deploy is Script {
     }
 
     /// @dev Reads a comma-separated address list from the environment.
-    function _parseOwners(string memory csv) internal view returns (address[] memory owners) {
+    function _parseOwners(string memory csv) internal pure returns (address[] memory owners) {
         string[] memory parts = _split(csv);
         owners = new address[](parts.length);
 

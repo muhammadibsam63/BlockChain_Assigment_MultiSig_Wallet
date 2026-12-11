@@ -1,0 +1,7 @@
+# Keep line endings stable so `forge fmt --check` passes on every platform.
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.ico binary
